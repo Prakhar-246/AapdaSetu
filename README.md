@@ -28,8 +28,45 @@ During catastrophic events (cyclones, flash floods, earthquakes, industrial haza
 
 | Resource | Link |
 | :--- | :--- |
+| **Live Web Application** | [https://aapdasetu-l9n9.onrender.com/](https://aapdasetu-l9n9.onrender.com/) |
 | **GitHub Repository** | [https://github.com/Prakhar-246/AapdaSetu](https://github.com/Prakhar-246/AapdaSetu) |
-| **Live Web Application** | Deployable in 1 click on [Streamlit Community Cloud](https://share.streamlit.io) |
+| **Cloud Deployment** | Deployable in 1 click on [Streamlit Community Cloud](https://share.streamlit.io) & Render |
+
+---
+
+## 📸 Platform Screenshots
+
+### 1. Command Center & Live Incident Table
+*Executive Overview KPIs, Critical Live Situation Ticker, multi-faceted filters, and priority-ranked incident table.*
+
+![Command Center Overview](assets/screenshots/command-center.png)
+
+### 2. Geospatial Situation Room (Incident Map)
+*Interactive India disaster map color-coded by operational priority (`HIGH` / `MEDIUM` / `LOW`) and scaled by population affected.*
+
+![Incident Map](assets/screenshots/incident-map.png)
+
+### 3. Incident Analytics & Severity Insights
+*Priority distribution, disaster-type breakdown, state-level high-priority counts, and resource shortage correlation.*
+
+![Incident Analytics](assets/screenshots/incident-analytics.png)
+
+### 4. Resource Pressure Center
+*Global demand vs. availability tracking for Ambulances, Rescue Teams, Shelter Capacity, and Medical Supplies, plus bottleneck ranking.*
+
+![Resource Pressure Center](assets/screenshots/resource-pressure.png)
+
+### 5. AI Operational Priority Prediction
+*Real-time ML inference outputting predicted priority tier, model confidence score, and class probability distribution.*
+
+![AI Prediction Result](assets/screenshots/ai-prediction.png)
+
+### 6. Demo Mode & Response Decision Support
+*One-click walkthrough of real dataset incidents with resource gap progress bars and automated operational guidance.*
+
+| Priority Walkthrough | Resource Situation & Decision Support |
+| :---: | :---: |
+| ![Demo Mode Overview](assets/screenshots/demo-mode.png) | ![Demo Mode Resource Detail](assets/screenshots/demo-mode-resource-detail.png) |
 
 ---
 
@@ -136,6 +173,8 @@ AapdaSetu/
 ├── quick_test.py                       # Quick sanity check runner
 ├── .streamlit/
 │   └── config.toml                     # Production server & dark-theme UI configuration
+├── assets/
+│   └── screenshots/                    # Platform UI & feature screenshots for README
 ├── Notebook/
 │   ├── aapdasetu_priority_model.pkl    # Serialized scikit-learn triage pipeline (~1.1 MB)
 │   ├── resq_priority_model.pkl         # Baseline model checkpoint (~1.7 MB)
